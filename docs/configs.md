@@ -18,6 +18,7 @@ the configuration file.
 | `$db_user` | The database user. |
 | `$db_pass` | The database user's password. |
 | `$qsl_page_note` | HTML shown on the home page under the QSO dates. Use it for paper QSL routes, LoTW notes and so on. |
+| `$embed_allowed_sites` | Sites allowed to embed the public pages in a frame. `"*"` (the default) allows any site. See [Embedding in Another Site](embedding.md#choosing-which-sites-can-embed-it). |
 | `$install_check_enabled` | `true` lets `check_install.php` run without logging in. Leave it `false` except while installing. |
 
 A typical configuration:
@@ -37,6 +38,8 @@ $db_pass   = "a-strong-password";
 $qsl_page_note = '<p><strong>Notes on QSLs:</strong></p>
 <p>For paper QSL, please QSL via our manager Q1XYZ.</p>
 <p>Electronic logs available from LoTW.</p>';
+
+$embed_allowed_sites = "*";
 
 $install_check_enabled = false;
 ```

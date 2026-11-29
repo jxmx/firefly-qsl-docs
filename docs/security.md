@@ -71,6 +71,18 @@ location ~ ^/(.*/)?templates/.*\.(?!(jpe?g|png|webp)$)[^/]+$ { deny all; }
     Upload logs through the [loader](loading.md) instead of copying `.adi`
     files onto the server next to the application.
 
+## Embedding
+
+The public pages (search, QSO list and card) can be shown in a frame on
+another site, so they can be [embedded](embedding.md) in a club website or
+a QRZ.com page. By default any site may embed them. To allow only your own
+sites, set `$embed_allowed_sites` (see
+[Embedding in Another Site](embedding.md#choosing-which-sites-can-embed-it)).
+
+The login page and every page for the station refuse to be shown in a
+frame on another site, whatever that setting says, so another site can't
+overlay them to trick someone into typing the password.
+
 ## The Installation Check
 
 `check_install.php` shows server details such as installed PHP modules and
