@@ -3,7 +3,7 @@ site_name = "Firefly QSL"
 site_url = "https://packetwarriors.com/firefly-qsl"
 site_description = "Documentation for Firefly QSL, the QSL card manager for amateur radio clubs"
 site_author = "Jason McCormick N8EI"
-copyright = "This work © 2017-2026 by Jason McCormick N8EI is licensed under CC BY-NC-SA 4.0."
+copyright = "This work © 2017-2026 by Jason McCormick N8EI is licensed under CC BY-SA 4.0."
 
 extra_css = [
   "stylesheets/extra.css",
