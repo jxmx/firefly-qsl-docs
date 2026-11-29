@@ -1,0 +1,38 @@
+/*
+ * Firefly QSL docs: app overrides on top of Packet Warriors
+ * Carbon & Signal v1.5.0 (pw-tokens.css, pw-fonts.css, pw-zensical.css,
+ * loaded from overrides/main.html). Use --pw-* role tokens only; do not
+ * introduce new colors here.
+ */
+
+/* Firefly product accent (Instrument Amber) for primary actions. */
+.md-typeset .md-button--primary {
+  color: var(--pw-on-action);
+  background: var(--pw-action);
+  border-color: var(--pw-action);
+}
+.md-typeset .md-button--primary:hover,
+.md-typeset .md-button--primary:focus {
+  color: var(--pw-on-action);
+  background: var(--pw-action-hover);
+  border-color: var(--pw-action-hover);
+}
+
+/* Show the Firefly symbol variant that matches the active scheme. */
+body:not([data-md-color-scheme="slate"]) .md-logo img.pw-logo--dark,
+[data-md-color-scheme="slate"] .md-logo img.pw-logo--light {
+  display: none;
+}
+
+/* Readable line spacing carried over from the previous theme. */
+.md-typeset {
+  line-height: 1.5em;
+}
+.md-typeset h1 {
+  line-height: 1.5em;
+  margin: 0 0 0.5em 0;
+}
+.md-typeset li {
+  line-height: 1.5em;
+  margin: 0 0 0.3em 0;
+}

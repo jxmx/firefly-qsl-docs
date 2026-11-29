@@ -1,0 +1,97 @@
+[project]
+site_name = "Firefly QSL"
+site_url = "https://packetwarriors.com/firefly-qsl"
+site_description = "Documentation for Firefly QSL, the QSL card manager for amateur radio clubs"
+site_author = "Jason McCormick N8EI"
+copyright = "This work © 2017-2026 by Jason McCormick N8EI is licensed under CC BY-NC-SA 4.0."
+
+extra_css = [
+  "stylesheets/extra.css",
+]
+
+nav = [
+  { "Home" = "index.md" },
+  { "Setup & Admin" = [
+    { "Security Notes" = "security.md" },
+    { "Installation" = "installation.md" },
+    { "Upgrading from 2.x" = "upgrading.md" },
+    { "Configuration" = "configs.md" },
+    { "Card Designer" = "designer.md" },
+    { "Embedding in Another Site" = "embedding.md" },
+    { "Command-Line Tools" = "helpers.md" },
+  ] },
+  { "User Guide" = [
+    { "Basics" = "basic.md" },
+    { "Loading Logs" = "loading.md" },
+    { "Getting Your QSL" = "retrieving.md" },
+    { "ADIF Export" = "export.md" },
+  ] },
+]
+
+[project.theme]
+variant = "classic"
+# Packet Warriors Carbon & Signal v1.5.0: template overrides load the
+# statically delivered tokens, fonts, adapter and Firefly logo.
+custom_dir = "overrides"
+font = false
+favicon = "https://packetwarriors.com/static/style/1.5.0/logos/firefly-icon.svg"
+features = [
+  "content.code.copy",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.sections",
+  "navigation.tabs",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "search.share",
+  "search.suggest",
+  "toc.follow",
+  "toc.integrate",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+
+[project.extra.consent]
+title = "Cookie consent"
+description = """
+We use cookies to recognize your repeated visits and preferences, as well \
+as to measure the effectiveness of our documentation and whether users \
+find what they're searching for. With your consent, you're helping us to \
+make our documentation better."""
+actions = [
+  "accept",
+  "reject",
+]
+
+[project.markdown_extensions]
+admonition = {}
+attr_list = {}
+md_in_html = {}
+pymdownx.details = {}
+pymdownx.superfences = {}
+
+[project.plugins.search]
+
+[project.plugins.glightbox]

@@ -1,0 +1,26 @@
+{#-
+  Packet Warriors Carbon & Signal v1.5.0, delivered statically from
+  https://packetwarriors.com/static/style/1.5.0/ (tags copied from that
+  release's integrity.json). Replaces the Google Fonts block; config.extra_css
+  (docs/stylesheets/extra.css) loads after this block as the app override layer.
+  Load order: tokens -> fonts -> Zensical adapter -> app overrides.
+-#}
+{% extends "base.html" %}
+
+{% block fonts %}
+  <script>document.documentElement.setAttribute("data-pw-product","firefly")</script>
+  <link rel="preconnect" href="https://packetwarriors.com" crossorigin>
+  <link rel="preload" href="https://packetwarriors.com/static/fonts/ibm-plex-sans/2.0.0/IBMPlexSans-Regular-Latin1.woff2" as="font" type="font/woff2" integrity="sha384-6d8e3kaS1KVbnj5B88GWeKdz5PnpeKr/abe0YapqjTD9FTaq8bex0wF1pH1BeBQy" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://packetwarriors.com/static/style/1.5.0/css/pw-tokens.css" integrity="sha384-cWw5Hh5OXAQ0On3DNn/amDvwK9pGF+7ifePcZ4hZSLUr1NIsGRIw3YVezNeMnBm8" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://packetwarriors.com/static/style/1.5.0/css/pw-fonts.css" integrity="sha384-lwmStOCHQy1bHmFYsnpO0x/BD70OPXlTKw0bdWEU7equuDxzEvykwHT2zeamJlpL" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://packetwarriors.com/static/style/1.5.0/css/pw-zensical.css" integrity="sha384-nal3/Pv0leU2tebzBVowUXqEK5WDbN0Q/7lIU9oECYvMWRmJlC0slweL5wvxukMu" crossorigin="anonymous">
+{% endblock %}
+
+{#-
+  Drop a palette saved by the pre-Carbon & Signal theme (scheme
+  "allstarlink"), which would otherwise be restored onto <body> and leave
+  neither default nor slate active. Runs after Zensical defines __md_get.
+-#}
+{% block extrahead %}
+  <script>try{var p=__md_get("__palette");if(p&&p.color&&["default","slate"].indexOf(p.color.scheme)<0)localStorage.removeItem(__md_scope.pathname+".__palette")}catch(e){}</script>
+{% endblock %}
